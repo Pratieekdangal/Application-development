@@ -1,0 +1,30 @@
+# --- .NET ---
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+*.user
+*.suo
+*.pfx
+appsettings.Development.json
+
+# --- Node / Vite ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env.local
+.env.development.local
+.env.production.local
+
+# --- SQLite (seeded with hashed passwords — do not commit) ---
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# --- Logs / OS / IDE ---
+*.log
+.DS_Store
+Thumbs.db
+.idea/
